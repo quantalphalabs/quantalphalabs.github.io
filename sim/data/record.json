@@ -1841,5 +1841,24 @@
   "total": 47.0,
   "home_score": 30,
   "away_score": 17
+ },
+ {
+  "game_id": "2026_13_HOU_PIT",
+  "week": 13,
+  "home": "PIT",
+  "away": "HOU",
+  "kickoff_at": "2026-12-06T20:20:00-05:00",
+  "stage": "pregame",
+  "run_at": "2026-12-06T23:20:20+00:00",
+  "sim_home_win": 0.4375,
+  "sim_margin": -1.9615,
+  "sim_total": 43.92049999999998,
+  "mkt_home_win": 0.4552531483415778,
+  "mkt_margin": -2.5,
+  "mkt_total": 36.5,
+  "margin": 3.0,
+  "total": 23.0,
+  "home_score": 13,
+  "away_score": 10
  }
 ]
