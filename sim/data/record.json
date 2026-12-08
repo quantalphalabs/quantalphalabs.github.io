@@ -1860,5 +1860,24 @@
   "total": 23.0,
   "home_score": 13,
   "away_score": 10
+ },
+ {
+  "game_id": "2026_13_DAL_SEA",
+  "week": 13,
+  "home": "SEA",
+  "away": "DAL",
+  "kickoff_at": "2026-12-07T20:15:00-05:00",
+  "stage": "night",
+  "run_at": "2026-12-07T01:00:20+00:00",
+  "sim_home_win": 0.6275000000000001,
+  "sim_margin": 3.4925,
+  "sim_total": 50.087499999999984,
+  "mkt_home_win": 0.7367855937662975,
+  "mkt_margin": 7.0,
+  "mkt_total": 51.5,
+  "margin": 26.0,
+  "total": 46.0,
+  "home_score": 36,
+  "away_score": 10
  }
 ]
