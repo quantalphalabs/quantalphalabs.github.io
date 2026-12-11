@@ -1879,5 +1879,24 @@
   "total": 46.0,
   "home_score": 36,
   "away_score": 10
+ },
+ {
+  "game_id": "2026_14_MIN_NE",
+  "week": 14,
+  "home": "NE",
+  "away": "MIN",
+  "kickoff_at": "2026-12-10T20:15:00-05:00",
+  "stage": "pregame",
+  "run_at": "2026-12-10T23:15:20+00:00",
+  "sim_home_win": 0.372,
+  "sim_margin": -3.8935,
+  "sim_total": 45.97349999999999,
+  "mkt_home_win": 0.3129541624686823,
+  "mkt_margin": -4.5,
+  "mkt_total": 39.5,
+  "margin": -1.0,
+  "total": 19.0,
+  "home_score": 9,
+  "away_score": 10
  }
 ]
