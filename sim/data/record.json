@@ -2145,5 +2145,24 @@
   "total": 77.0,
   "home_score": 37,
   "away_score": 40
+ },
+ {
+  "game_id": "2026_14_PIT_JAX",
+  "week": 14,
+  "home": "JAX",
+  "away": "PIT",
+  "kickoff_at": "2026-12-14T20:15:00-05:00",
+  "stage": "night",
+  "run_at": "2026-12-14T01:00:19+00:00",
+  "sim_home_win": 0.4905,
+  "sim_margin": -0.2635,
+  "sim_total": 46.514499999999984,
+  "mkt_home_win": 0.7105993006149764,
+  "mkt_margin": 6.5,
+  "mkt_total": 37.5,
+  "margin": 18.0,
+  "total": 36.0,
+  "home_score": 27,
+  "away_score": 9
  }
 ]
