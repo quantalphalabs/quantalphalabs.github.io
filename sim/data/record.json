@@ -2164,5 +2164,24 @@
   "total": 36.0,
   "home_score": 27,
   "away_score": 9
+ },
+ {
+  "game_id": "2026_15_SF_LAC",
+  "week": 15,
+  "home": "LAC",
+  "away": "SF",
+  "kickoff_at": "2026-12-17T20:15:00-05:00",
+  "stage": "pregame",
+  "run_at": "2026-12-17T23:15:20+00:00",
+  "sim_home_win": 0.385,
+  "sim_margin": -3.552,
+  "sim_total": 46.95999999999999,
+  "mkt_home_win": 0.1817644971407984,
+  "mkt_margin": -10.0,
+  "mkt_total": 50.5,
+  "margin": -10.0,
+  "total": 52.0,
+  "home_score": 21,
+  "away_score": 31
  }
 ]
