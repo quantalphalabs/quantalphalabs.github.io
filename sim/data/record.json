@@ -2202,5 +2202,24 @@
   "total": 42.0,
   "home_score": 17,
   "away_score": 25
+ },
+ {
+  "game_id": "2026_15_CHI_BUF",
+  "week": 15,
+  "home": "BUF",
+  "away": "CHI",
+  "kickoff_at": "2026-12-19T20:20:00-05:00",
+  "stage": "pregame",
+  "run_at": "2026-12-19T23:20:20+00:00",
+  "sim_home_win": 0.5095,
+  "sim_margin": 0.39,
+  "sim_total": 50.83399999999999,
+  "mkt_home_win": 0.6140609978682792,
+  "mkt_margin": 3.0,
+  "mkt_total": 56.5,
+  "margin": 6.0,
+  "total": 62.0,
+  "home_score": 34,
+  "away_score": 28
  }
 ]
