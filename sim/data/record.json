@@ -2183,5 +2183,24 @@
   "total": 52.0,
   "home_score": 21,
   "away_score": 31
+ },
+ {
+  "game_id": "2026_15_SEA_PHI",
+  "week": 15,
+  "home": "PHI",
+  "away": "SEA",
+  "kickoff_at": "2026-12-19T17:00:00-05:00",
+  "stage": "pregame",
+  "run_at": "2026-12-19T20:00:20+00:00",
+  "sim_home_win": 0.24425,
+  "sim_margin": -8.184,
+  "sim_total": 43.237999999999985,
+  "mkt_home_win": 0.1512486809708055,
+  "mkt_margin": -11.5,
+  "mkt_total": 39.5,
+  "margin": -8.0,
+  "total": 42.0,
+  "home_score": 17,
+  "away_score": 25
  }
 ]
