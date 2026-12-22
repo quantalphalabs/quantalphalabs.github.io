@@ -2449,5 +2449,24 @@
   "total": 51.0,
   "home_score": 24,
   "away_score": 27
+ },
+ {
+  "game_id": "2026_15_NE_KC",
+  "week": 15,
+  "home": "KC",
+  "away": "NE",
+  "kickoff_at": "2026-12-21T20:15:00-05:00",
+  "stage": "pregame",
+  "run_at": "2026-12-21T23:29:40+00:00",
+  "sim_home_win": 0.62975,
+  "sim_margin": 3.723,
+  "sim_total": 45.463999999999984,
+  "mkt_home_win": 0.8272221155692071,
+  "mkt_margin": 10.5,
+  "mkt_total": 36.5,
+  "margin": -3.0,
+  "total": 43.0,
+  "home_score": 20,
+  "away_score": 23
  }
 ]
