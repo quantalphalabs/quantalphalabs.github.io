@@ -2468,5 +2468,24 @@
   "total": 43.0,
   "home_score": 20,
   "away_score": 23
+ },
+ {
+  "game_id": "2026_16_HOU_PHI",
+  "week": 16,
+  "home": "PHI",
+  "away": "HOU",
+  "kickoff_at": "2026-12-24T20:15:00-05:00",
+  "stage": "pregame",
+  "run_at": "2026-12-24T23:15:20+00:00",
+  "sim_home_win": 0.3915,
+  "sim_margin": -3.184,
+  "sim_total": 44.158999999999985,
+  "mkt_home_win": 0.28025405945892656,
+  "mkt_margin": -6.5,
+  "mkt_total": 35.5,
+  "margin": -4.0,
+  "total": 30.0,
+  "home_score": 13,
+  "away_score": 17
  }
 ]
