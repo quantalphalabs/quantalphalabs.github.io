@@ -2487,5 +2487,24 @@
   "total": 30.0,
   "home_score": 13,
   "away_score": 17
+ },
+ {
+  "game_id": "2026_16_GB_CHI",
+  "week": 16,
+  "home": "CHI",
+  "away": "GB",
+  "kickoff_at": "2026-12-25T13:00:00-05:00",
+  "stage": "pregame",
+  "run_at": "2026-12-25T16:52:32+00:00",
+  "sim_home_win": 0.493,
+  "sim_margin": -0.0875,
+  "sim_total": 52.471499999999985,
+  "mkt_home_win": 0.6206383463585302,
+  "mkt_margin": 3.5,
+  "mkt_total": 47.5,
+  "margin": 2.0,
+  "total": 40.0,
+  "home_score": 21,
+  "away_score": 19
  }
 ]
