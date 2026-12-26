@@ -2525,5 +2525,24 @@
   "total": 44.0,
   "home_score": 20,
   "away_score": 24
+ },
+ {
+  "game_id": "2026_16_LA_SEA",
+  "week": 16,
+  "home": "SEA",
+  "away": "LA",
+  "kickoff_at": "2026-12-25T20:15:00-05:00",
+  "stage": "pregame",
+  "run_at": "2026-12-25T23:15:19+00:00",
+  "sim_home_win": 0.5255,
+  "sim_margin": 0.934,
+  "sim_total": 48.002999999999986,
+  "mkt_home_win": 0.6427642007144716,
+  "mkt_margin": 3.5,
+  "mkt_total": 38.5,
+  "margin": 7.0,
+  "total": 33.0,
+  "home_score": 20,
+  "away_score": 13
  }
 ]
