@@ -2506,5 +2506,24 @@
   "total": 40.0,
   "home_score": 21,
   "away_score": 19
+ },
+ {
+  "game_id": "2026_16_BUF_DEN",
+  "week": 16,
+  "home": "DEN",
+  "away": "BUF",
+  "kickoff_at": "2026-12-25T16:30:00-05:00",
+  "stage": "pregame",
+  "run_at": "2026-12-25T19:30:20+00:00",
+  "sim_home_win": 0.5755,
+  "sim_margin": 1.779,
+  "sim_total": 47.828999999999986,
+  "mkt_home_win": 0.39676686627924124,
+  "mkt_margin": -3.0,
+  "mkt_total": 53.5,
+  "margin": -4.0,
+  "total": 44.0,
+  "home_score": 20,
+  "away_score": 24
  }
 ]
