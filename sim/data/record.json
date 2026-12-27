@@ -2544,5 +2544,24 @@
   "total": 33.0,
   "home_score": 20,
   "away_score": 13
+ },
+ {
+  "game_id": "2026_16_CIN_IND",
+  "week": 16,
+  "home": "IND",
+  "away": "CIN",
+  "kickoff_at": "2026-12-26T16:30:00-05:00",
+  "stage": "pregame",
+  "run_at": "2026-12-26T19:30:20+00:00",
+  "sim_home_win": 0.4145,
+  "sim_margin": -2.394,
+  "sim_total": 49.045999999999985,
+  "mkt_home_win": 0.20632440101109759,
+  "mkt_margin": -9.5,
+  "mkt_total": 53.5,
+  "margin": -18.0,
+  "total": 64.0,
+  "home_score": 23,
+  "away_score": 41
  }
 ]
