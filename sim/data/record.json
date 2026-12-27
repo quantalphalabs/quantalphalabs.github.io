@@ -2563,5 +2563,24 @@
   "total": 64.0,
   "home_score": 23,
   "away_score": 41
+ },
+ {
+  "game_id": "2026_16_WAS_MIN",
+  "week": 16,
+  "home": "MIN",
+  "away": "WAS",
+  "kickoff_at": "2026-12-26T20:00:00-05:00",
+  "stage": "pregame",
+  "run_at": "2026-12-26T23:00:20+00:00",
+  "sim_home_win": 0.60875,
+  "sim_margin": 3.271,
+  "sim_total": 45.86699999999998,
+  "mkt_home_win": 0.7358368885802163,
+  "mkt_margin": 7.0,
+  "mkt_total": 41.5,
+  "margin": -7.0,
+  "total": 27.0,
+  "home_score": 10,
+  "away_score": 17
  }
 ]
