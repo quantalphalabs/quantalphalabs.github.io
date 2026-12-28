@@ -2696,5 +2696,43 @@
   "total": 35.0,
   "home_score": 9,
   "away_score": 26
+ },
+ {
+  "game_id": "2026_16_TEN_LV",
+  "week": 16,
+  "home": "LV",
+  "away": "TEN",
+  "kickoff_at": "2026-12-27T16:05:00-05:00",
+  "stage": "pregame",
+  "run_at": "2026-12-27T19:05:19+00:00",
+  "sim_home_win": 0.40850000000000003,
+  "sim_margin": -2.4255,
+  "sim_total": 41.71849999999999,
+  "mkt_home_win": 0.5895794377713689,
+  "mkt_margin": 3.0,
+  "mkt_total": 52.5,
+  "margin": 6.0,
+  "total": 26.0,
+  "home_score": 16,
+  "away_score": 10
+ },
+ {
+  "game_id": "2026_16_SF_KC",
+  "week": 16,
+  "home": "KC",
+  "away": "SF",
+  "kickoff_at": "2026-12-27T16:25:00-05:00",
+  "stage": "pregame",
+  "run_at": "2026-12-27T19:25:20+00:00",
+  "sim_home_win": 0.5075,
+  "sim_margin": 0.023,
+  "sim_total": 47.515999999999984,
+  "mkt_home_win": 0.43468150188719745,
+  "mkt_margin": -2.5,
+  "mkt_total": 47.5,
+  "margin": 11.0,
+  "total": 29.0,
+  "home_score": 20,
+  "away_score": 9
  }
 ]
