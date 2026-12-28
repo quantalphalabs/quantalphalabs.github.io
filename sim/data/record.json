@@ -2734,5 +2734,24 @@
   "total": 29.0,
   "home_score": 20,
   "away_score": 9
+ },
+ {
+  "game_id": "2026_16_JAX_DAL",
+  "week": 16,
+  "home": "DAL",
+  "away": "JAX",
+  "kickoff_at": "2026-12-27T20:20:00-05:00",
+  "stage": "pregame",
+  "run_at": "2026-12-27T23:20:19+00:00",
+  "sim_home_win": 0.47774999999999995,
+  "sim_margin": -1.129,
+  "sim_total": 50.23999999999999,
+  "mkt_home_win": 0.3907927510091901,
+  "mkt_margin": -3.0,
+  "mkt_total": 56.5,
+  "margin": -6.0,
+  "total": 54.0,
+  "home_score": 24,
+  "away_score": 30
  }
 ]
