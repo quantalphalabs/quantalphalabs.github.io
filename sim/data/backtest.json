@@ -1,26 +1,26 @@
 {
- "games": 192,
+ "games": 208,
  "weeks": [
   3,
-  15
+  16
  ],
- "brier_sim": 0.21731451822916667,
- "brier_market": 0.20876045858251477,
- "margin_mae_sim": 9.438320312499998,
- "margin_mae_market": 8.973958333333334,
- "total_mae_sim": 10.994440104166666,
- "total_mae_market": 10.255208333333334,
- "total_bias_sim": -0.05623697916666678,
- "total_bias_market": -1.6041666666666667,
- "sim_vs_market_margin_corr": 0.8108914501004916,
+ "brier_sim": 0.21859752854567308,
+ "brier_market": 0.2053594821979853,
+ "margin_mae_sim": 9.45563701923077,
+ "margin_mae_market": 8.872596153846153,
+ "total_mae_sim": 11.071598557692308,
+ "total_mae_market": 10.29326923076923,
+ "total_bias_sim": 0.5941706730769227,
+ "total_bias_market": -0.8798076923076923,
+ "sim_vs_market_margin_corr": 0.7988006279223364,
  "ats_w_l_p": [
+  103,
   97,
-  89,
-  6
+  8
  ],
  "ou_w_l_p": [
-  95,
-  97,
+  101,
+  107,
   0
  ],
  "sims_per_game": 400

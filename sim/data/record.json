@@ -2753,5 +2753,24 @@
   "total": 54.0,
   "home_score": 24,
   "away_score": 30
+ },
+ {
+  "game_id": "2026_16_NYG_DET",
+  "week": 16,
+  "home": "DET",
+  "away": "NYG",
+  "kickoff_at": "2026-12-28T20:15:00-05:00",
+  "stage": "pregame",
+  "run_at": "2026-12-28T23:15:20+00:00",
+  "sim_home_win": 0.789,
+  "sim_margin": 9.33,
+  "sim_total": 47.80899999999998,
+  "mkt_home_win": 0.7337998653266458,
+  "mkt_margin": 7.0,
+  "mkt_total": 50.5,
+  "margin": 7.0,
+  "total": 27.0,
+  "home_score": 17,
+  "away_score": 10
  }
 ]
